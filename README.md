@@ -228,6 +228,24 @@ ALTER TABLE administrator
 
 Do not run this alteration again if the columns already exist. Create an administrator account using a securely generated PHP `password_hash()` value; the login code checks passwords with `password_verify()`. Do not publish administrator passwords or private credentials in this repository.
 
+## 🗄️ Database Tables Overview
+
+EravurGo uses a MySQL relational database to manage tourism information and visitor activities.
+
+The database contains seven main tables:
+
+| Table | Description |
+|---|---|
+| categories | Stores tourist destination categories. |
+| tourist_places | Stores destination information and coordinates. |
+| administrator | Stores administrator account details. |
+| visit_plan | Stores visitor visit plans. |
+| visit_plan_details | Stores selected destinations and their visit order. |
+| reviews | Stores visitor ratings and comments. |
+| contact_messages | Stores messages submitted through the contact form. |
+
+The database uses relationships between categories, tourist places, visit plans, visit-plan details and reviews to organize application data.
+
 ### 6. Run the application
 
 Open your browser and visit:
