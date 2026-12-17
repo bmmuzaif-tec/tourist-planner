@@ -280,6 +280,22 @@ Registration No.: E2410945
 University of Moratuwa  
 Module: ITE2953 – Programming Group Project (25S2)
 
+## 🧭 How to Use EravurGo
+
+Visitors can use the system through the following workflow:
+
+1. Open the EravurGo homepage.
+2. Browse available tourist destinations.
+3. Search for places or filter destinations by category.
+4. Select a destination to view its description, address, opening hours and location.
+5. Use Google Maps to view the destination or get directions.
+6. Prepare a one-day visit plan by selecting tourist places.
+7. Review the itinerary and estimated travel distance.
+8. Export the visit plan as a PDF document.
+9. Submit ratings and reviews or send a message through the contact form.
+
+The available features depend on the functionality implemented in the application.
+
 ## 🎯 Project Scope
 
 EravurGo is designed as a local tourist discovery and one-day visit planning system.
