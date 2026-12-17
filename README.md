@@ -280,6 +280,20 @@ Registration No.: E2410945
 University of Moratuwa  
 Module: ITE2953 – Programming Group Project (25S2)
 
+## 🎯 Project Scope
+
+EravurGo is designed as a local tourist discovery and one-day visit planning system.
+
+The system focuses on:
+- Discovering tourist destinations in Eravur and nearby areas.
+- Accessing useful destination information.
+- Preparing and managing one-day visit itineraries.
+- Viewing destination locations and Google Maps directions.
+- Exporting visit plans as PDF documents.
+
+**Out of scope:** Online hotel reservations, ticket bookings, payment processing and travel-agent services.
+
+The project is intended to support local tourism information discovery and personal visit planning.
 ## 📄 License
 
 This project was developed for academic purposes as part of the ITE2953 Programming Group Project. No separate open-source license is specified in this repository.
